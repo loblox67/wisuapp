@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WisuApp</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Syne:wght@800&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">Wisu<span class="dot">App</span></span>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">v2.4.1 · Actualizado el 17 de junio de 2026</div>
+    <h1 class="hero-title">La app que <em>no</em><br>encontrarás<br>en la tienda.</h1>
+    <p class="hero-sub">Sin censura de plataformas. Sin esperas de aprobación.<br>Descarga directa, sin intermediarios.</p>
+    <a href="#" class="btn-primary" onclick="handleDownload(); return false;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Descargar APK
+    </a>
+    <div class="hero-meta">
+      <span>📦 27.70 MB</span>
+      <span>⚡ Android 7.0+</span>
+    </div>
+
+    <!-- Floating phone mockup -->
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="screen-top-bar"></div>
+          <div class="screen-icon"></div>
+          <div class="screen-line"></div>
+          <div class="screen-line short"></div>
+          <div class="screen-btn"></div>
+        </div>
+      </div>
+      <div class="phone-shadow"></div>
+    </div>
+  </section>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <span>⬇ Descarga iniciada…</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
