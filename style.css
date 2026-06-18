@@ -191,6 +191,61 @@ body {
 
 /* ─── RESPONSIVE ─────────────────────────────── */
 @media (max-width: 768px) {
+  /* Oculta el teléfono flotante en móvil */
   .phone-wrap { display: none; }
-  .hero-title { font-size: 2.8rem; }
+
+  /* Hero centrado y con buen espacio */
+  .hero {
+    min-height: 100svh;
+    padding: 110px 6% 60px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero::before { display: none; }
+
+  /* Badge centrado */
+  .hero-badge {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.85rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Título más pequeño y legible */
+  .hero-title {
+    font-size: clamp(2.4rem, 11vw, 3.2rem);
+    max-width: 100%;
+  }
+
+  /* Subtítulo centrado */
+  .hero-sub {
+    font-size: 1rem;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Botón ancho completo */
+  .btn-primary {
+    width: 100%;
+    justify-content: center;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  /* Meta info centrada */
+  .hero-meta {
+    justify-content: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    font-size: 0.82rem;
+  }
+
+  /* Toast más ancho en móvil */
+  .toast {
+    width: 90%;
+    text-align: center;
+    justify-content: center;
+  }
 }
